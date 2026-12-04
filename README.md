@@ -1,2 +1,7 @@
-# u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4
-Undervisited Radar: rank the next Roblox breakout — offline forecaster for the make.fun bounty
+[![make.fun · u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4](https://make.fun/badge/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4.svg)](https://make.fun/bounty/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/nusacreativenetwork/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/nusacreativenetwork/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4)
+
+# Undervisited Radar — rank the next Roblox breakout
+
+An offline forecaster in a single Python file (Python 3.13, standard library only), written for the make.fun bounty "Undervisited Radar: Rank the Next Roblox Breakout" (u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4). It reads one JSON snapshot of Roblox game records from /input/<id>.in and writes a ranked shortlist of at most 10 game ids (each under 25,000 total visits) to /output/<id>.out — the games it expects to pass 100,000 visits within the 30 days after the snapshot, likeliest first. Deterministic: two runs write identical bytes.
